@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ricochet Rooms</title>
+<meta name="description" content="A VR slingshot puzzle game for Meta Quest. Pull, aim and bank your shot off the walls to bring down the target.">
+<meta property="og:title" content="Ricochet Rooms">
+<meta property="og:description" content="A VR slingshot puzzle game. Pull, aim and bank your shot off the walls to bring down the target. Coming to Meta Quest 3 and 3S in early 2027.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mattiasolssondev.github.io/ricochet-rooms/img/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<style>
+  :root { --bg: #0b0d12; --text: #e6e9ef; --muted: #9aa3b2; --accent: #ff7a2f; --link: #3ec8ff; --rule: #232836; --panel: #12151d; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #ffffff; --text: #1a1d24; --muted: #5b6372; --accent: #c4521a; --link: #0b6fa8; --rule: #e3e6ec; --panel: #f4f6f9; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .hero { display: block; width: 100%; height: auto; background: #000; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 56px; }
+  h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .lead { font-size: 1.25rem; line-height: 1.5; margin: 0 0 8px; }
+  .when { color: var(--accent); font-weight: 600; margin: 0 0 32px; }
+  h2 { font-size: 1.1rem; margin: 36px 0 10px; padding-top: 20px; border-top: 1px solid var(--rule); }
+  ul { padding-left: 22px; margin: 0; }
+  li { margin: 0 0 8px; }
+  a { color: var(--link); }
+  .trailer { display: block; position: relative; border-radius: 10px; overflow: hidden; background: #000; }
+  .trailer img { display: block; width: 100%; height: auto; }
+  .trailer span { position: absolute; left: 12px; bottom: 12px; background: rgba(0, 0, 0, 0.72); color: #fff; padding: 6px 12px; border-radius: 6px; font-weight: 600; }
+  .note { color: var(--muted); font-size: 0.95rem; margin: 8px 0 0; }
+  footer { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 20px; color: var(--muted); font-size: 0.95rem; }
+  footer p { margin: 0 0 6px; }
+</style>
+</head>
+<body>
+<picture>
+  <source media="(max-width: 700px)" srcset="img/cover.jpg">
+  <img class="hero" src="img/hero.jpg" width="1800" height="540" alt="Ricochet Rooms: a hand pulls a glowing slingshot back in a room of lit grid walls, with the yellow target ahead.">
+</picture>
+<main>
+<h1>Ricochet Rooms</h1>
+<p class="lead">A VR slingshot puzzle game. Pull, aim and bank your shot off the walls to bring down the target. The more it bounces, the harder it hits.</p>
+<p class="when">Coming to Meta Quest 3 and 3S in early 2027.</p>
+
+<h2>How it plays</h2>
+<ul>
+  <li>Pinch in front of you and a slingshot appears in your hand with a ball loaded. Pull back, aim and let go.</li>
+  <li>Every room is a shot puzzle. The straight line is often blocked, so look for the wall that gets you there.</li>
+  <li>48 rooms in eight chapters, each teaching one idea: power, bank shots, switches, armour, launch pads, double banks, digging and a finale that mixes them.</li>
+  <li>Up to three stars in every room, and no timers.</li>
+  <li>Endless mode builds new rooms as you play, and the Daily room is the same for everyone.</li>
+  <li>Play with your hands or with Touch controllers.</li>
+</ul>
+
+<h2>Trailer</h2>
+<a class="trailer" href="https://www.youtube.com/watch?v=famLYBwmWWk">
+  <img src="img/trailer.jpg" width="960" height="540" alt="The trailer: a ball mid-flight in a voxel room, its 18th bounce lighting up.">
+  <span>Watch on YouTube</span>
+</a>
+<p class="note">Filmed in the headset, from an earlier build.</p>
+
+<footer>
+  <p>Contact: <a href="mailto:ricochetrooms@gmail.com">ricochetrooms@gmail.com</a></p>
+  <p><a href="privacy.html">Privacy policy</a></p>
+  <p>Made by GamesByMattias. Meta Quest is a trademark of Meta Platforms, Inc.</p>
+</footer>
+</main>
+</body>
+</html>
